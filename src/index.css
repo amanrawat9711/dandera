@@ -1,0 +1,18 @@
+@import "tailwindcss";
+/* Auto moving from left to right */
+/* Auto moving from left to right */
+@keyframes auto-drive {
+  0% {
+    /* start well off the left side of the screen */
+    transform: translateX(-60vw);
+  }
+  100% {
+    /* drive past the right edge of the screen */
+    transform: translateX(110vw);
+  }
+}
+
+/* speed + keep final position */
+.auto-drive {
+  animation: auto-drive 5s linear forwards;
+}
